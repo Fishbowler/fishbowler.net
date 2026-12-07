@@ -13,5 +13,6 @@
     "html_handling": "auto-trailing-slash",
     // Serve Hugo's 404.html (from the theme) for missing pages.
     "not_found_handling": "404-page"
-  }
+  },
+  "previews": {}
 }
