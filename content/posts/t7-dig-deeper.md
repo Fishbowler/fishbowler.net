@@ -37,7 +37,3 @@ We tried this in our last team meeting. The team got the idea very quickly, and 
 * _At least one of the examples was more "what else" than "dig deeper"_
 
 Seems like this could be a good tool, and it's my use of it that needs some work!
-
-I used a very simple slide deck which you're free to pinch: [Google Drive](https://docs.google.com/presentation/d/1x_kruac6iGO7LXNHWwMuCuo84xJAMOYWhyp6HdyD1y8/edit?usp=sharing).
-
-Any & all feedback welcome!

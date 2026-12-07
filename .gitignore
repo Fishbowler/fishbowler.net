@@ -4,3 +4,5 @@ node_modules
 .firebase
 
 .hugo_build.lock
+.lycheecache
+lychee/

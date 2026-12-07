@@ -1,0 +1,32 @@
+# External link checking, run locally with scripts/check-links.sh.
+# https://lychee.cli.rs/usage/config/
+
+# Only check http(s) links; relative/internal links are covered by htmlproofer
+# in the deploy builds.
+scheme = ["https", "http"]
+
+# Many sites (Ministry of Testing, GitHub, reactormag.com, ...) answer 403 to
+# automated requests even though the page is fine in a browser, and 429 just
+# means we were rate limited. Treat those as alive so the report only lists
+# links that are genuinely gone.
+accept = ["200..=299", "403", "429", "999"]
+
+user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+max_concurrency = 8
+
+exclude_all_private = true
+
+# Resolve root-relative links (/img/...) against Hugo's static dir.
+root_dir = "static"
+
+exclude = [
+  '^https?://localhost',
+  '^https?://(www\.)?(twitter|x)\.com/',
+  '^https?://t\.co/',
+  '^https?://gmpg\.org/xfn/11',
+  '^https?://(www\.)?fishbowler\.net',
+  '^https?://fishbowler-net\.web\.app',
+]

@@ -150,7 +150,7 @@ Now you can simply `npm test` to run all of that testing, find out whether you'v
 
 I had old posts on Blogger that I didn't want to lose. As it turns out, I didn't have to copy and paste every post and convert it to markdown. There's a bunch of friendly folk out there who have been through this journey before and build some great tools to import posts from old sites.
 
-If this is something that interests you, take a look at [this post](https://gohugo.io/tools/migrations/) in Hugo's docs.
+If this is something that interests you, take a look at [this post](https://web.archive.org/web/20190602102032/https://gohugo.io/tools/migrations/) in Hugo's docs.
 
 ### Step 11a: Test again
 
