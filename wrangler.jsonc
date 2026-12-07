@@ -1,0 +1,16 @@
+// Cloudflare Workers static-assets site. Workers Builds runs
+// scripts/build.sh to build ./public, then deploys with `npx wrangler deploy`.
+// https://developers.cloudflare.com/workers/static-assets/
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fishbowler-net",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    // Serve /posts/foo/ from posts/foo/index.html and redirect /posts/foo to
+    // /posts/foo/, matching Hugo's URLs.
+    "html_handling": "auto-trailing-slash",
+    // Serve Hugo's 404.html (from the theme) for missing pages.
+    "not_found_handling": "404-page"
+  }
+}
