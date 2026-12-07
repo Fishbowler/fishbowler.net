@@ -4,6 +4,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "fishbowler-net",
+  "account_id": "47cc7e09e0ee097703fd1a52c13a29ed",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
