@@ -1,6 +1,6 @@
 ## Basic Configuration
 baseurl = "https://fishbowler.net/"
-languageCode = "en"
+locale = "en"
 
 title = "fishbowler.net"
 theme = "hyde-hyde"
@@ -11,7 +11,8 @@ theme = "hyde-hyde"
 
 # summarylength = 30
 
-paginate = 10
+[pagination]
+  pagerSize = 10
 
 ## Site Settings
 [params]
