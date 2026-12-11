@@ -28,5 +28,4 @@ exclude = [
   '^https?://t\.co/',
   '^https?://gmpg\.org/xfn/11',
   '^https?://(www\.)?fishbowler\.net',
-  '^https?://fishbowler-net\.web\.app',
 ]
