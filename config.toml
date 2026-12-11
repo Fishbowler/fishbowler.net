@@ -7,7 +7,6 @@ theme = "hyde-hyde"
 
 ## Hugo Built-in Features
 # disqusShortname = "your-disqus-shortname"
-googleAnalytics = "UA-142196820-1"
 # enableRobotsTXT = true
 
 # summarylength = 30
