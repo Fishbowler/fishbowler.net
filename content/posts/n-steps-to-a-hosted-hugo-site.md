@@ -119,7 +119,7 @@ Lets break that up a bit and explain what it's doing:
 | $PWD/public/:/root/public           | mounts your public folder (which hugo generated) as /root/public inside the container                       |
 | cibuilds/hugo                       | the container we'll run - I'm using CircleCI's image because I'll probably move this to building there soon |
 | htmlproofer /root/public            | run htmlproofer on the /root/public folder                                                                  |
-| --allow-hash-href                   | permits <a href='#'>                                                                                        |
+| --allow-hash-href                   | permits `<a href='#'>`                                                                                      |
 | --check-html                        | validates the HTML formatting and structure                                                                 |
 | --internal-domains='yourdomain.com' | sets the domain that this site will live in - swap it for the URL in config.toml (used when checking links) |
 | --empty-alt-ignore                  | suppresses errors on empty alt tags for images                                                              |
